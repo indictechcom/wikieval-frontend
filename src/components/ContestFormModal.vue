@@ -22,6 +22,7 @@ import {
   mdiAutoFix,
 } from '@mdi/js'
 import { AUTO_METRICS, AUTO_OPERATORS } from '../utils/autoScore'
+import WIKIPEDIAS from '../data/wikipedias.json'
 
 // Icon per eligibility-rule key (the catalog is data; icons are presentation).
 const RULE_ICONS = {
@@ -183,6 +184,18 @@ function fromContest(c) {
 }
 
 const form = ref(blankForm())
+
+// Open Wikipedias (data/wikipedias.json). A contest saved before this was a
+// dropdown may hold a free-text value that isn't in the list; keep it as an
+// extra option so editing doesn't silently blank it.
+const projectItems = computed(() => {
+  const current = form.value.project_name
+  if (current && !WIKIPEDIAS.some((w) => w.value === current)) {
+    return [{ value: current, title: current }, ...WIKIPEDIAS]
+  }
+  return WIKIPEDIAS
+})
+
 const scoringMode = ref('simple') // 'simple' | 'multi_parameter'
 const loading = ref(false)
 const error = ref('')
@@ -409,10 +422,15 @@ async function submit() {
               />
             </v-col>
             <v-col cols="12" md="6">
-              <v-text-field
+              <v-autocomplete
                 v-model="form.project_name"
+                :items="projectItems"
+                item-title="title"
+                item-value="value"
                 label="Project Name *"
-                placeholder="e.g. commons, en.wikipedia"
+                placeholder="Search Wikipedias, e.g. English"
+                hint="Only Wikipedia contests are supported."
+                persistent-hint
                 variant="outlined"
                 density="comfortable"
               />
