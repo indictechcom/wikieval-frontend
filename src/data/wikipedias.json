@@ -1,0 +1,1742 @@
+[
+ {
+  "value": "ab.wikipedia",
+  "title": "Abkhazian Wikipedia",
+  "language": "Abkhazian"
+ },
+ {
+  "value": "ace.wikipedia",
+  "title": "Achinese Wikipedia",
+  "language": "Acehnese"
+ },
+ {
+  "value": "ady.wikipedia",
+  "title": "Adyghe Wikipedia",
+  "language": "Adyghe"
+ },
+ {
+  "value": "af.wikipedia",
+  "title": "Afrikaans Wikipedia",
+  "language": "Afrikaans"
+ },
+ {
+  "value": "sq.wikipedia",
+  "title": "Albanian Wikipedia",
+  "language": "Albanian"
+ },
+ {
+  "value": "als.wikipedia",
+  "title": "Alemannisch Wikipedia",
+  "language": "Alemannic"
+ },
+ {
+  "value": "alt.wikipedia",
+  "title": "Altai Wikipedia",
+  "language": "Southern Altai"
+ },
+ {
+  "value": "am.wikipedia",
+  "title": "Amharic Wikipedia",
+  "language": "Amharic"
+ },
+ {
+  "value": "ami.wikipedia",
+  "title": "Amis Wikipedia",
+  "language": "Amis"
+ },
+ {
+  "value": "anp.wikipedia",
+  "title": "Angika Wikipedia",
+  "language": "Angika"
+ },
+ {
+  "value": "ar.wikipedia",
+  "title": "Arabic Wikipedia",
+  "language": "Arabic"
+ },
+ {
+  "value": "an.wikipedia",
+  "title": "Aragonese Wikipedia",
+  "language": "Aragonese"
+ },
+ {
+  "value": "hy.wikipedia",
+  "title": "Armenian Wikipedia",
+  "language": "Armenian"
+ },
+ {
+  "value": "roa-rup.wikipedia",
+  "title": "Aromanian Wikipedia",
+  "language": "Aromanian"
+ },
+ {
+  "value": "frp.wikipedia",
+  "title": "Arpitan Wikipedia",
+  "language": "Arpitan"
+ },
+ {
+  "value": "as.wikipedia",
+  "title": "Assamese Wikipedia",
+  "language": "Assamese"
+ },
+ {
+  "value": "ast.wikipedia",
+  "title": "Asturian Wikipedia",
+  "language": "Asturian"
+ },
+ {
+  "value": "tay.wikipedia",
+  "title": "Atayal Wikipedia",
+  "language": "Atayal"
+ },
+ {
+  "value": "atj.wikipedia",
+  "title": "Atikamekw Wikipedia",
+  "language": "Atikamekw"
+ },
+ {
+  "value": "av.wikipedia",
+  "title": "Avaric Wikipedia",
+  "language": "Avaric"
+ },
+ {
+  "value": "awa.wikipedia",
+  "title": "Awadhi Wikipedia",
+  "language": "Awadhi"
+ },
+ {
+  "value": "ay.wikipedia",
+  "title": "Aymara Wikipedia",
+  "language": "Aymara"
+ },
+ {
+  "value": "az.wikipedia",
+  "title": "Azerbaijani Wikipedia",
+  "language": "Azerbaijani"
+ },
+ {
+  "value": "ban.wikipedia",
+  "title": "Balinese Wikipedia",
+  "language": "Balinese"
+ },
+ {
+  "value": "bm.wikipedia",
+  "title": "Bambara Wikipedia",
+  "language": "Bambara"
+ },
+ {
+  "value": "bjn.wikipedia",
+  "title": "Banjar Wikipedia",
+  "language": "Banjar"
+ },
+ {
+  "value": "map-bms.wikipedia",
+  "title": "Basa Banyumasan Wikipedia",
+  "language": "Banyumasan"
+ },
+ {
+  "value": "ba.wikipedia",
+  "title": "Bashkir Wikipedia",
+  "language": "Bashkir"
+ },
+ {
+  "value": "eu.wikipedia",
+  "title": "Basque Wikipedia",
+  "language": "Basque"
+ },
+ {
+  "value": "bar.wikipedia",
+  "title": "Bavarian Wikipedia",
+  "language": "Bavarian"
+ },
+ {
+  "value": "be-tarask.wikipedia",
+  "title": "Belarusian (Taraškievica) Wikipedia",
+  "language": "Belarusian (Taraškievica orthography)"
+ },
+ {
+  "value": "be.wikipedia",
+  "title": "Belarusian Wikipedia",
+  "language": "Belarusian"
+ },
+ {
+  "value": "bn.wikipedia",
+  "title": "Bengali Wikipedia",
+  "language": "Bangla"
+ },
+ {
+  "value": "bew.wikipedia",
+  "title": "Betawi Wikipedia",
+  "language": "Betawi"
+ },
+ {
+  "value": "bh.wikipedia",
+  "title": "Bhojpuri Wikipedia",
+  "language": "Bhojpuri"
+ },
+ {
+  "value": "bcl.wikipedia",
+  "title": "Bikol Central Wikipedia",
+  "language": "Central Bikol"
+ },
+ {
+  "value": "bpy.wikipedia",
+  "title": "Bishnupriya Wikipedia",
+  "language": "Bishnupriya"
+ },
+ {
+  "value": "bi.wikipedia",
+  "title": "Bislama Wikipedia",
+  "language": "Bislama"
+ },
+ {
+  "value": "bol.wikipedia",
+  "title": "Bole Wikipedia",
+  "language": "Bole"
+ },
+ {
+  "value": "bs.wikipedia",
+  "title": "Bosnian Wikipedia",
+  "language": "Bosnian"
+ },
+ {
+  "value": "br.wikipedia",
+  "title": "Breton Wikipedia",
+  "language": "Breton"
+ },
+ {
+  "value": "bug.wikipedia",
+  "title": "Buginese Wikipedia",
+  "language": "Buginese"
+ },
+ {
+  "value": "bg.wikipedia",
+  "title": "Bulgarian Wikipedia",
+  "language": "Bulgarian"
+ },
+ {
+  "value": "my.wikipedia",
+  "title": "Burmese Wikipedia",
+  "language": "Burmese"
+ },
+ {
+  "value": "bxr.wikipedia",
+  "title": "Buryat Wikipedia",
+  "language": "Russia Buriat"
+ },
+ {
+  "value": "zh-yue.wikipedia",
+  "title": "Cantonese Wikipedia",
+  "language": "Cantonese"
+ },
+ {
+  "value": "ca.wikipedia",
+  "title": "Catalan Wikipedia",
+  "language": "Catalan"
+ },
+ {
+  "value": "ceb.wikipedia",
+  "title": "Cebuano Wikipedia",
+  "language": "Cebuano"
+ },
+ {
+  "value": "dtp.wikipedia",
+  "title": "Central Dusun Wikipedia",
+  "language": "Central Dusun"
+ },
+ {
+  "value": "knc.wikipedia",
+  "title": "Central Kanuri Wikipedia",
+  "language": "Central Kanuri"
+ },
+ {
+  "value": "ckb.wikipedia",
+  "title": "Central Kurdish Wikipedia",
+  "language": "Central Kurdish"
+ },
+ {
+  "value": "ch.wikipedia",
+  "title": "Chamorro Wikipedia",
+  "language": "Chamorro"
+ },
+ {
+  "value": "cbk-zam.wikipedia",
+  "title": "Chavacano de Zamboanga Wikipedia",
+  "language": "Chavacano"
+ },
+ {
+  "value": "ce.wikipedia",
+  "title": "Chechen Wikipedia",
+  "language": "Chechen"
+ },
+ {
+  "value": "chr.wikipedia",
+  "title": "Cherokee Wikipedia",
+  "language": "Cherokee"
+ },
+ {
+  "value": "chy.wikipedia",
+  "title": "Cheyenne Wikipedia",
+  "language": "Cheyenne"
+ },
+ {
+  "value": "zh.wikipedia",
+  "title": "Chinese Wikipedia",
+  "language": "Chinese"
+ },
+ {
+  "value": "cu.wikipedia",
+  "title": "Church Slavic Wikipedia",
+  "language": "Church Slavic"
+ },
+ {
+  "value": "cv.wikipedia",
+  "title": "Chuvash Wikipedia",
+  "language": "Chuvash"
+ },
+ {
+  "value": "zh-classical.wikipedia",
+  "title": "Classical Chinese Wikipedia",
+  "language": "Literary Chinese"
+ },
+ {
+  "value": "ksh.wikipedia",
+  "title": "Colognian Wikipedia",
+  "language": "Colognian"
+ },
+ {
+  "value": "kw.wikipedia",
+  "title": "Cornish Wikipedia",
+  "language": "Cornish"
+ },
+ {
+  "value": "co.wikipedia",
+  "title": "Corsican Wikipedia",
+  "language": "Corsican"
+ },
+ {
+  "value": "crh.wikipedia",
+  "title": "Crimean Tatar Wikipedia",
+  "language": "Crimean Tatar"
+ },
+ {
+  "value": "hr.wikipedia",
+  "title": "Croatian Wikipedia",
+  "language": "Croatian"
+ },
+ {
+  "value": "cs.wikipedia",
+  "title": "Czech Wikipedia",
+  "language": "Czech"
+ },
+ {
+  "value": "dga.wikipedia",
+  "title": "Dagaare Wikipedia",
+  "language": "Southern Dagaare"
+ },
+ {
+  "value": "dag.wikipedia",
+  "title": "Dagbani Wikipedia",
+  "language": "Dagbani"
+ },
+ {
+  "value": "da.wikipedia",
+  "title": "Danish Wikipedia",
+  "language": "Danish"
+ },
+ {
+  "value": "din.wikipedia",
+  "title": "Dinka Wikipedia",
+  "language": "Dinka"
+ },
+ {
+  "value": "dv.wikipedia",
+  "title": "Divehi Wikipedia",
+  "language": "Divehi"
+ },
+ {
+  "value": "dty.wikipedia",
+  "title": "Doteli Wikipedia",
+  "language": "Doteli"
+ },
+ {
+  "value": "nl.wikipedia",
+  "title": "Dutch Wikipedia",
+  "language": "Dutch"
+ },
+ {
+  "value": "dz.wikipedia",
+  "title": "Dzongkha Wikipedia",
+  "language": "Dzongkha"
+ },
+ {
+  "value": "mhr.wikipedia",
+  "title": "Eastern Mari Wikipedia",
+  "language": "Eastern Mari"
+ },
+ {
+  "value": "arz.wikipedia",
+  "title": "Egyptian Arabic Wikipedia",
+  "language": "Egyptian Arabic"
+ },
+ {
+  "value": "eml.wikipedia",
+  "title": "Emiliano-Romagnolo Wikipedia",
+  "language": "Emilian"
+ },
+ {
+  "value": "en.wikipedia",
+  "title": "English Wikipedia",
+  "language": "English"
+ },
+ {
+  "value": "myv.wikipedia",
+  "title": "Erzya Wikipedia",
+  "language": "Erzya"
+ },
+ {
+  "value": "eo.wikipedia",
+  "title": "Esperanto Wikipedia",
+  "language": "Esperanto"
+ },
+ {
+  "value": "et.wikipedia",
+  "title": "Estonian Wikipedia",
+  "language": "Estonian"
+ },
+ {
+  "value": "ee.wikipedia",
+  "title": "Ewe Wikipedia",
+  "language": "Ewe"
+ },
+ {
+  "value": "ext.wikipedia",
+  "title": "Extremaduran Wikipedia",
+  "language": "Extremaduran"
+ },
+ {
+  "value": "fat.wikipedia",
+  "title": "Fante Wikipedia",
+  "language": "Fanti"
+ },
+ {
+  "value": "gur.wikipedia",
+  "title": "Farefare Wikipedia",
+  "language": "Frafra"
+ },
+ {
+  "value": "fo.wikipedia",
+  "title": "Faroese Wikipedia",
+  "language": "Faroese"
+ },
+ {
+  "value": "hif.wikipedia",
+  "title": "Fiji Hindi Wikipedia",
+  "language": "Fiji Hindi"
+ },
+ {
+  "value": "fj.wikipedia",
+  "title": "Fijian Wikipedia",
+  "language": "Fijian"
+ },
+ {
+  "value": "fi.wikipedia",
+  "title": "Finnish Wikipedia",
+  "language": "Finnish"
+ },
+ {
+  "value": "fon.wikipedia",
+  "title": "Fon Wikipedia",
+  "language": "Fon"
+ },
+ {
+  "value": "fr.wikipedia",
+  "title": "French Wikipedia",
+  "language": "French"
+ },
+ {
+  "value": "fur.wikipedia",
+  "title": "Friulian Wikipedia",
+  "language": "Friulian"
+ },
+ {
+  "value": "ff.wikipedia",
+  "title": "Fulah Wikipedia",
+  "language": "Fula"
+ },
+ {
+  "value": "gag.wikipedia",
+  "title": "Gagauz Wikipedia",
+  "language": "Gagauz"
+ },
+ {
+  "value": "gl.wikipedia",
+  "title": "Galician Wikipedia",
+  "language": "Galician"
+ },
+ {
+  "value": "gan.wikipedia",
+  "title": "Gan Chinese Wikipedia",
+  "language": "Gan"
+ },
+ {
+  "value": "lg.wikipedia",
+  "title": "Ganda Wikipedia",
+  "language": "Ganda"
+ },
+ {
+  "value": "ka.wikipedia",
+  "title": "Georgian Wikipedia",
+  "language": "Georgian"
+ },
+ {
+  "value": "de.wikipedia",
+  "title": "German Wikipedia",
+  "language": "German"
+ },
+ {
+  "value": "gpe.wikipedia",
+  "title": "Ghanaian Pidgin Wikipedia",
+  "language": "Ghanaian Pidgin"
+ },
+ {
+  "value": "glk.wikipedia",
+  "title": "Gilaki Wikipedia",
+  "language": "Gilaki"
+ },
+ {
+  "value": "gom.wikipedia",
+  "title": "Goan Konkani Wikipedia",
+  "language": "Goan Konkani"
+ },
+ {
+  "value": "gor.wikipedia",
+  "title": "Gorontalo Wikipedia",
+  "language": "Gorontalo"
+ },
+ {
+  "value": "got.wikipedia",
+  "title": "Gothic Wikipedia",
+  "language": "Gothic"
+ },
+ {
+  "value": "el.wikipedia",
+  "title": "Greek Wikipedia",
+  "language": "Greek"
+ },
+ {
+  "value": "gn.wikipedia",
+  "title": "Guarani Wikipedia",
+  "language": "Guarani"
+ },
+ {
+  "value": "gcr.wikipedia",
+  "title": "Guianan Creole Wikipedia",
+  "language": "Guianan Creole"
+ },
+ {
+  "value": "gu.wikipedia",
+  "title": "Gujarati Wikipedia",
+  "language": "Gujarati"
+ },
+ {
+  "value": "guw.wikipedia",
+  "title": "Gun Wikipedia",
+  "language": "Gun"
+ },
+ {
+  "value": "ht.wikipedia",
+  "title": "Haitian Creole Wikipedia",
+  "language": "Haitian Creole"
+ },
+ {
+  "value": "hak.wikipedia",
+  "title": "Hakka Chinese Wikipedia",
+  "language": "Hakka Chinese"
+ },
+ {
+  "value": "ha.wikipedia",
+  "title": "Hausa Wikipedia",
+  "language": "Hausa"
+ },
+ {
+  "value": "haw.wikipedia",
+  "title": "Hawaiian Wikipedia",
+  "language": "Hawaiian"
+ },
+ {
+  "value": "he.wikipedia",
+  "title": "Hebrew Wikipedia",
+  "language": "Hebrew"
+ },
+ {
+  "value": "hi.wikipedia",
+  "title": "Hindi Wikipedia",
+  "language": "Hindi"
+ },
+ {
+  "value": "hu.wikipedia",
+  "title": "Hungarian Wikipedia",
+  "language": "Hungarian"
+ },
+ {
+  "value": "iba.wikipedia",
+  "title": "Iban Wikipedia",
+  "language": "Iban"
+ },
+ {
+  "value": "is.wikipedia",
+  "title": "Icelandic Wikipedia",
+  "language": "Icelandic"
+ },
+ {
+  "value": "io.wikipedia",
+  "title": "Ido Wikipedia",
+  "language": "Ido"
+ },
+ {
+  "value": "igl.wikipedia",
+  "title": "Igala Wikipedia",
+  "language": "Igala"
+ },
+ {
+  "value": "ig.wikipedia",
+  "title": "Igbo Wikipedia",
+  "language": "Igbo"
+ },
+ {
+  "value": "ilo.wikipedia",
+  "title": "Iloko Wikipedia",
+  "language": "Iloko"
+ },
+ {
+  "value": "smn.wikipedia",
+  "title": "Inari Sami Wikipedia",
+  "language": "Inari Sami"
+ },
+ {
+  "value": "id.wikipedia",
+  "title": "Indonesian Wikipedia",
+  "language": "Indonesian"
+ },
+ {
+  "value": "inh.wikipedia",
+  "title": "Ingush Wikipedia",
+  "language": "Ingush"
+ },
+ {
+  "value": "ia.wikipedia",
+  "title": "Interlingua Wikipedia",
+  "language": "Interlingua"
+ },
+ {
+  "value": "ie.wikipedia",
+  "title": "Interlingue Wikipedia",
+  "language": "Interlingue"
+ },
+ {
+  "value": "isv.wikipedia",
+  "title": "Interslavic Wikipedia",
+  "language": "Interslavic"
+ },
+ {
+  "value": "iu.wikipedia",
+  "title": "Inuktitut Wikipedia",
+  "language": "Inuktitut"
+ },
+ {
+  "value": "ik.wikipedia",
+  "title": "Inupiaq Wikipedia",
+  "language": "Inupiaq"
+ },
+ {
+  "value": "ga.wikipedia",
+  "title": "Irish Wikipedia",
+  "language": "Irish"
+ },
+ {
+  "value": "it.wikipedia",
+  "title": "Italian Wikipedia",
+  "language": "Italian"
+ },
+ {
+  "value": "jam.wikipedia",
+  "title": "Jamaican Patois Wikipedia",
+  "language": "Jamaican Creole English"
+ },
+ {
+  "value": "ja.wikipedia",
+  "title": "Japanese Wikipedia",
+  "language": "Japanese"
+ },
+ {
+  "value": "jv.wikipedia",
+  "title": "Javanese Wikipedia",
+  "language": "Javanese"
+ },
+ {
+  "value": "kaj.wikipedia",
+  "title": "Jju Wikipedia",
+  "language": "Jju"
+ },
+ {
+  "value": "kbd.wikipedia",
+  "title": "Kabardian Wikipedia",
+  "language": "Kabardian"
+ },
+ {
+  "value": "kbp.wikipedia",
+  "title": "Kabiyè Wikipedia",
+  "language": "Kabiye"
+ },
+ {
+  "value": "kab.wikipedia",
+  "title": "Kabyle Wikipedia",
+  "language": "Kabyle"
+ },
+ {
+  "value": "xal.wikipedia",
+  "title": "Kalmyk Wikipedia",
+  "language": "Kalmyk"
+ },
+ {
+  "value": "kn.wikipedia",
+  "title": "Kannada Wikipedia",
+  "language": "Kannada"
+ },
+ {
+  "value": "kaa.wikipedia",
+  "title": "Kara-Kalpak Wikipedia",
+  "language": "Kara-Kalpak"
+ },
+ {
+  "value": "krc.wikipedia",
+  "title": "Karachay-Balkar Wikipedia",
+  "language": "Karachay-Balkar"
+ },
+ {
+  "value": "kai.wikipedia",
+  "title": "Karai-Karai Wikipedia",
+  "language": "Karekare"
+ },
+ {
+  "value": "ks.wikipedia",
+  "title": "Kashmiri Wikipedia",
+  "language": "Kashmiri"
+ },
+ {
+  "value": "csb.wikipedia",
+  "title": "Kashubian Wikipedia",
+  "language": "Kashubian"
+ },
+ {
+  "value": "kk.wikipedia",
+  "title": "Kazakh Wikipedia",
+  "language": "Kazakh"
+ },
+ {
+  "value": "km.wikipedia",
+  "title": "Khmer Wikipedia",
+  "language": "Khmer"
+ },
+ {
+  "value": "ki.wikipedia",
+  "title": "Kikuyu Wikipedia",
+  "language": "Kikuyu"
+ },
+ {
+  "value": "rw.wikipedia",
+  "title": "Kinyarwanda Wikipedia",
+  "language": "Kinyarwanda"
+ },
+ {
+  "value": "kge.wikipedia",
+  "title": "Komering Wikipedia",
+  "language": "Komering"
+ },
+ {
+  "value": "kv.wikipedia",
+  "title": "Komi Wikipedia",
+  "language": "Komi"
+ },
+ {
+  "value": "koi.wikipedia",
+  "title": "Komi-Permyak Wikipedia",
+  "language": "Komi-Permyak"
+ },
+ {
+  "value": "kg.wikipedia",
+  "title": "Kongo Wikipedia",
+  "language": "Kongo"
+ },
+ {
+  "value": "ko.wikipedia",
+  "title": "Korean Wikipedia",
+  "language": "Korean"
+ },
+ {
+  "value": "avk.wikipedia",
+  "title": "Kotava Wikipedia",
+  "language": "Kotava"
+ },
+ {
+  "value": "ku.wikipedia",
+  "title": "Kurdish Wikipedia",
+  "language": "Kurdish"
+ },
+ {
+  "value": "kus.wikipedia",
+  "title": "Kusaal Wikipedia",
+  "language": "Kusaal"
+ },
+ {
+  "value": "ky.wikipedia",
+  "title": "Kyrgyz Wikipedia",
+  "language": "Kyrgyz"
+ },
+ {
+  "value": "lld.wikipedia",
+  "title": "Ladin Wikipedia",
+  "language": "Ladin"
+ },
+ {
+  "value": "lad.wikipedia",
+  "title": "Ladino Wikipedia",
+  "language": "Ladino"
+ },
+ {
+  "value": "lbe.wikipedia",
+  "title": "Lak Wikipedia",
+  "language": "Lak"
+ },
+ {
+  "value": "lo.wikipedia",
+  "title": "Lao Wikipedia",
+  "language": "Lao"
+ },
+ {
+  "value": "ltg.wikipedia",
+  "title": "Latgalian Wikipedia",
+  "language": "Latgalian"
+ },
+ {
+  "value": "la.wikipedia",
+  "title": "Latin Wikipedia",
+  "language": "Latin"
+ },
+ {
+  "value": "lv.wikipedia",
+  "title": "Latvian Wikipedia",
+  "language": "Latvian"
+ },
+ {
+  "value": "lez.wikipedia",
+  "title": "Lezghian Wikipedia",
+  "language": "Lezghian"
+ },
+ {
+  "value": "lij.wikipedia",
+  "title": "Ligurian Wikipedia",
+  "language": "Ligurian"
+ },
+ {
+  "value": "li.wikipedia",
+  "title": "Limburgish Wikipedia",
+  "language": "Limburgish"
+ },
+ {
+  "value": "ln.wikipedia",
+  "title": "Lingala Wikipedia",
+  "language": "Lingala"
+ },
+ {
+  "value": "lfn.wikipedia",
+  "title": "Lingua Franca Nova Wikipedia",
+  "language": "Lingua Franca Nova"
+ },
+ {
+  "value": "lt.wikipedia",
+  "title": "Lithuanian Wikipedia",
+  "language": "Lithuanian"
+ },
+ {
+  "value": "olo.wikipedia",
+  "title": "Livvi-Karelian Wikipedia",
+  "language": "Livvi-Karelian"
+ },
+ {
+  "value": "jbo.wikipedia",
+  "title": "Lojban Wikipedia",
+  "language": "Lojban"
+ },
+ {
+  "value": "lmo.wikipedia",
+  "title": "Lombard Wikipedia",
+  "language": "Lombard"
+ },
+ {
+  "value": "nds.wikipedia",
+  "title": "Low German Wikipedia",
+  "language": "Low German"
+ },
+ {
+  "value": "nds-nl.wikipedia",
+  "title": "Low Saxon Wikipedia",
+  "language": "Low Saxon"
+ },
+ {
+  "value": "dsb.wikipedia",
+  "title": "Lower Sorbian Wikipedia",
+  "language": "Lower Sorbian"
+ },
+ {
+  "value": "lb.wikipedia",
+  "title": "Luxembourgish Wikipedia",
+  "language": "Luxembourgish"
+ },
+ {
+  "value": "mk.wikipedia",
+  "title": "Macedonian Wikipedia",
+  "language": "Macedonian"
+ },
+ {
+  "value": "mad.wikipedia",
+  "title": "Madurese Wikipedia",
+  "language": "Madurese"
+ },
+ {
+  "value": "mag.wikipedia",
+  "title": "Magahi Wikipedia",
+  "language": "Magahi"
+ },
+ {
+  "value": "mai.wikipedia",
+  "title": "Maithili Wikipedia",
+  "language": "Maithili"
+ },
+ {
+  "value": "mg.wikipedia",
+  "title": "Malagasy Wikipedia",
+  "language": "Malagasy"
+ },
+ {
+  "value": "ms.wikipedia",
+  "title": "Malay Wikipedia",
+  "language": "Malay"
+ },
+ {
+  "value": "ml.wikipedia",
+  "title": "Malayalam Wikipedia",
+  "language": "Malayalam"
+ },
+ {
+  "value": "mt.wikipedia",
+  "title": "Maltese Wikipedia",
+  "language": "Maltese"
+ },
+ {
+  "value": "btm.wikipedia",
+  "title": "Mandailing Wikipedia",
+  "language": "Batak Mandailing"
+ },
+ {
+  "value": "mni.wikipedia",
+  "title": "Manipuri Wikipedia",
+  "language": "Manipuri"
+ },
+ {
+  "value": "gv.wikipedia",
+  "title": "Manx Wikipedia",
+  "language": "Manx"
+ },
+ {
+  "value": "mi.wikipedia",
+  "title": "Maori Wikipedia",
+  "language": "Māori"
+ },
+ {
+  "value": "mr.wikipedia",
+  "title": "Marathi Wikipedia",
+  "language": "Marathi"
+ },
+ {
+  "value": "mzn.wikipedia",
+  "title": "Mazanderani Wikipedia",
+  "language": "Mazanderani"
+ },
+ {
+  "value": "cdo.wikipedia",
+  "title": "Min Dong Chinese Wikipedia",
+  "language": "Mindong"
+ },
+ {
+  "value": "zh-min-nan.wikipedia",
+  "title": "Min Nan Wikipedia",
+  "language": "Minnan"
+ },
+ {
+  "value": "min.wikipedia",
+  "title": "Minangkabau Wikipedia",
+  "language": "Minangkabau"
+ },
+ {
+  "value": "xmf.wikipedia",
+  "title": "Mingrelian Wikipedia",
+  "language": "Mingrelian"
+ },
+ {
+  "value": "mwl.wikipedia",
+  "title": "Mirandese Wikipedia",
+  "language": "Mirandese"
+ },
+ {
+  "value": "mdf.wikipedia",
+  "title": "Moksha Wikipedia",
+  "language": "Moksha"
+ },
+ {
+  "value": "mnw.wikipedia",
+  "title": "Mon Wikipedia",
+  "language": "Mon"
+ },
+ {
+  "value": "mn.wikipedia",
+  "title": "Mongolian Wikipedia",
+  "language": "Mongolian"
+ },
+ {
+  "value": "mos.wikipedia",
+  "title": "Mooré Wikipedia",
+  "language": "Mossi"
+ },
+ {
+  "value": "zgh.wikipedia",
+  "title": "Moroccan Amazigh Wikipedia",
+  "language": "Standard Moroccan Tamazight"
+ },
+ {
+  "value": "ary.wikipedia",
+  "title": "Moroccan Arabic Wikipedia",
+  "language": "Moroccan Arabic"
+ },
+ {
+  "value": "nqo.wikipedia",
+  "title": "N'Ko Wikipedia",
+  "language": "N’Ko"
+ },
+ {
+  "value": "nv.wikipedia",
+  "title": "Navajo Wikipedia",
+  "language": "Navajo"
+ },
+ {
+  "value": "ppl.wikipedia",
+  "title": "Nawat Wikipedia",
+  "language": "Nawat"
+ },
+ {
+  "value": "nap.wikipedia",
+  "title": "Neapolitan Wikipedia",
+  "language": "Neapolitan"
+ },
+ {
+  "value": "ne.wikipedia",
+  "title": "Nepali Wikipedia",
+  "language": "Nepali"
+ },
+ {
+  "value": "new.wikipedia",
+  "title": "Newari Wikipedia",
+  "language": "Newari"
+ },
+ {
+  "value": "nia.wikipedia",
+  "title": "Nias Wikipedia",
+  "language": "Nias"
+ },
+ {
+  "value": "pcm.wikipedia",
+  "title": "Nigerian Pidgin Wikipedia",
+  "language": "Nigerian Pidgin"
+ },
+ {
+  "value": "frr.wikipedia",
+  "title": "Northern Frisian Wikipedia",
+  "language": "Northern Frisian"
+ },
+ {
+  "value": "se.wikipedia",
+  "title": "Northern Sami Wikipedia",
+  "language": "Northern Sami"
+ },
+ {
+  "value": "nso.wikipedia",
+  "title": "Northern Sotho Wikipedia",
+  "language": "Northern Sotho"
+ },
+ {
+  "value": "no.wikipedia",
+  "title": "Norwegian Bokmål Wikipedia",
+  "language": "Norwegian Bokmål"
+ },
+ {
+  "value": "nn.wikipedia",
+  "title": "Norwegian Nynorsk Wikipedia",
+  "language": "Norwegian Nynorsk"
+ },
+ {
+  "value": "nrm.wikipedia",
+  "title": "Nouormand Wikipedia",
+  "language": "Norman"
+ },
+ {
+  "value": "nov.wikipedia",
+  "title": "Novial Wikipedia",
+  "language": "Novial"
+ },
+ {
+  "value": "nup.wikipedia",
+  "title": "Nupe Wikipedia",
+  "language": "Nupe"
+ },
+ {
+  "value": "ny.wikipedia",
+  "title": "Nyanja Wikipedia",
+  "language": "Nyanja"
+ },
+ {
+  "value": "nah.wikipedia",
+  "title": "Nāhuatl Wikipedia",
+  "language": "Nahuatl"
+ },
+ {
+  "value": "ann.wikipedia",
+  "title": "Obolo Wikipedia",
+  "language": "Obolo"
+ },
+ {
+  "value": "oc.wikipedia",
+  "title": "Occitan Wikipedia",
+  "language": "Occitan"
+ },
+ {
+  "value": "ang.wikipedia",
+  "title": "Old English Wikipedia",
+  "language": "Old English"
+ },
+ {
+  "value": "or.wikipedia",
+  "title": "Oriya Wikipedia",
+  "language": "Odia"
+ },
+ {
+  "value": "om.wikipedia",
+  "title": "Oromo Wikipedia",
+  "language": "Oromo"
+ },
+ {
+  "value": "os.wikipedia",
+  "title": "Ossetic Wikipedia",
+  "language": "Ossetic"
+ },
+ {
+  "value": "blk.wikipedia",
+  "title": "Pa'O Wikipedia",
+  "language": "Pa'O"
+ },
+ {
+  "value": "pwn.wikipedia",
+  "title": "Paiwan Wikipedia",
+  "language": "Paiwan"
+ },
+ {
+  "value": "pfl.wikipedia",
+  "title": "Palatine German Wikipedia",
+  "language": "Palatine German"
+ },
+ {
+  "value": "pi.wikipedia",
+  "title": "Pali Wikipedia",
+  "language": "Pali"
+ },
+ {
+  "value": "pam.wikipedia",
+  "title": "Pampanga Wikipedia",
+  "language": "Pampanga"
+ },
+ {
+  "value": "pag.wikipedia",
+  "title": "Pangasinan Wikipedia",
+  "language": "Pangasinan"
+ },
+ {
+  "value": "rsk.wikipedia",
+  "title": "Pannonian Rusyn Wikipedia",
+  "language": "Pannonian Rusyn"
+ },
+ {
+  "value": "pap.wikipedia",
+  "title": "Papiamento Wikipedia",
+  "language": "Papiamento"
+ },
+ {
+  "value": "ps.wikipedia",
+  "title": "Pashto Wikipedia",
+  "language": "Pashto"
+ },
+ {
+  "value": "pdc.wikipedia",
+  "title": "Pennsylvania German Wikipedia",
+  "language": "Pennsylvania German"
+ },
+ {
+  "value": "fa.wikipedia",
+  "title": "Persian Wikipedia",
+  "language": "Persian"
+ },
+ {
+  "value": "pcd.wikipedia",
+  "title": "Picard Wikipedia",
+  "language": "Picard"
+ },
+ {
+  "value": "pms.wikipedia",
+  "title": "Piedmontese Wikipedia",
+  "language": "Piedmontese"
+ },
+ {
+  "value": "pl.wikipedia",
+  "title": "Polish Wikipedia",
+  "language": "Polish"
+ },
+ {
+  "value": "pnt.wikipedia",
+  "title": "Pontic Wikipedia",
+  "language": "Pontic"
+ },
+ {
+  "value": "pt.wikipedia",
+  "title": "Portuguese Wikipedia",
+  "language": "Portuguese"
+ },
+ {
+  "value": "pa.wikipedia",
+  "title": "Punjabi Wikipedia",
+  "language": "Punjabi"
+ },
+ {
+  "value": "qu.wikipedia",
+  "title": "Quechua Wikipedia",
+  "language": "Quechua"
+ },
+ {
+  "value": "rki.wikipedia",
+  "title": "Rakhine Wikipedia",
+  "language": "Arakanese"
+ },
+ {
+  "value": "rmy.wikipedia",
+  "title": "Romani Wikipedia",
+  "language": "Vlax Romani"
+ },
+ {
+  "value": "ro.wikipedia",
+  "title": "Romanian Wikipedia",
+  "language": "Romanian"
+ },
+ {
+  "value": "rm.wikipedia",
+  "title": "Romansh Wikipedia",
+  "language": "Romansh"
+ },
+ {
+  "value": "rn.wikipedia",
+  "title": "Rundi Wikipedia",
+  "language": "Rundi"
+ },
+ {
+  "value": "ru.wikipedia",
+  "title": "Russian Wikipedia",
+  "language": "Russian"
+ },
+ {
+  "value": "rue.wikipedia",
+  "title": "Rusyn Wikipedia",
+  "language": "Rusyn"
+ },
+ {
+  "value": "sah.wikipedia",
+  "title": "Sakha Wikipedia",
+  "language": "Yakut"
+ },
+ {
+  "value": "szy.wikipedia",
+  "title": "Sakizaya Wikipedia",
+  "language": "Sakizaya"
+ },
+ {
+  "value": "sm.wikipedia",
+  "title": "Samoan Wikipedia",
+  "language": "Samoan"
+ },
+ {
+  "value": "bat-smg.wikipedia",
+  "title": "Samogitian Wikipedia",
+  "language": "Samogitian"
+ },
+ {
+  "value": "sg.wikipedia",
+  "title": "Sango Wikipedia",
+  "language": "Sango"
+ },
+ {
+  "value": "sa.wikipedia",
+  "title": "Sanskrit Wikipedia",
+  "language": "Sanskrit"
+ },
+ {
+  "value": "sat.wikipedia",
+  "title": "Santali Wikipedia",
+  "language": "Santali"
+ },
+ {
+  "value": "skr.wikipedia",
+  "title": "Saraiki Wikipedia",
+  "language": "Saraiki"
+ },
+ {
+  "value": "sc.wikipedia",
+  "title": "Sardinian Wikipedia",
+  "language": "Sardinian"
+ },
+ {
+  "value": "stq.wikipedia",
+  "title": "Saterland Frisian Wikipedia",
+  "language": "Saterland Frisian"
+ },
+ {
+  "value": "sco.wikipedia",
+  "title": "Scots Wikipedia",
+  "language": "Scots"
+ },
+ {
+  "value": "gd.wikipedia",
+  "title": "Scottish Gaelic Wikipedia",
+  "language": "Scottish Gaelic"
+ },
+ {
+  "value": "trv.wikipedia",
+  "title": "Seediq Wikipedia",
+  "language": "Taroko"
+ },
+ {
+  "value": "sr.wikipedia",
+  "title": "Serbian Wikipedia",
+  "language": "Serbian"
+ },
+ {
+  "value": "sh.wikipedia",
+  "title": "Serbo-Croatian Wikipedia",
+  "language": "Serbo-Croatian"
+ },
+ {
+  "value": "shn.wikipedia",
+  "title": "Shan Wikipedia",
+  "language": "Shan"
+ },
+ {
+  "value": "sn.wikipedia",
+  "title": "Shona Wikipedia",
+  "language": "Shona"
+ },
+ {
+  "value": "scn.wikipedia",
+  "title": "Sicilian Wikipedia",
+  "language": "Sicilian"
+ },
+ {
+  "value": "szl.wikipedia",
+  "title": "Silesian Wikipedia",
+  "language": "Silesian"
+ },
+ {
+  "value": "simple.wikipedia",
+  "title": "Simple English Wikipedia",
+  "language": "English"
+ },
+ {
+  "value": "sd.wikipedia",
+  "title": "Sindhi Wikipedia",
+  "language": "Sindhi"
+ },
+ {
+  "value": "si.wikipedia",
+  "title": "Sinhala Wikipedia",
+  "language": "Sinhala"
+ },
+ {
+  "value": "sk.wikipedia",
+  "title": "Slovak Wikipedia",
+  "language": "Slovak"
+ },
+ {
+  "value": "sl.wikipedia",
+  "title": "Slovenian Wikipedia",
+  "language": "Slovenian"
+ },
+ {
+  "value": "so.wikipedia",
+  "title": "Somali Wikipedia",
+  "language": "Somali"
+ },
+ {
+  "value": "azb.wikipedia",
+  "title": "South Azerbaijani Wikipedia",
+  "language": "South Azerbaijani"
+ },
+ {
+  "value": "nr.wikipedia",
+  "title": "Southern Ndebele Wikipedia",
+  "language": "South Ndebele"
+ },
+ {
+  "value": "st.wikipedia",
+  "title": "Southern Sotho Wikipedia",
+  "language": "Southern Sotho"
+ },
+ {
+  "value": "es.wikipedia",
+  "title": "Spanish Wikipedia",
+  "language": "Spanish"
+ },
+ {
+  "value": "srn.wikipedia",
+  "title": "Sranan Tongo Wikipedia",
+  "language": "Sranan Tongo"
+ },
+ {
+  "value": "su.wikipedia",
+  "title": "Sundanese Wikipedia",
+  "language": "Sundanese"
+ },
+ {
+  "value": "sw.wikipedia",
+  "title": "Swahili Wikipedia",
+  "language": "Swahili"
+ },
+ {
+  "value": "ss.wikipedia",
+  "title": "Swati Wikipedia",
+  "language": "Swati"
+ },
+ {
+  "value": "sv.wikipedia",
+  "title": "Swedish Wikipedia",
+  "language": "Swedish"
+ },
+ {
+  "value": "syl.wikipedia",
+  "title": "Sylheti Wikipedia",
+  "language": "Sylheti"
+ },
+ {
+  "value": "arc.wikipedia",
+  "title": "Syriac Wikipedia",
+  "language": "Aramaic"
+ },
+ {
+  "value": "shi.wikipedia",
+  "title": "Tachelhit Wikipedia",
+  "language": "Tachelhit"
+ },
+ {
+  "value": "tl.wikipedia",
+  "title": "Tagalog Wikipedia",
+  "language": "Tagalog"
+ },
+ {
+  "value": "ty.wikipedia",
+  "title": "Tahitian Wikipedia",
+  "language": "Tahitian"
+ },
+ {
+  "value": "tdd.wikipedia",
+  "title": "Tai Nüa Wikipedia",
+  "language": "Tai Nuea"
+ },
+ {
+  "value": "tg.wikipedia",
+  "title": "Tajik Wikipedia",
+  "language": "Tajik"
+ },
+ {
+  "value": "tly.wikipedia",
+  "title": "Talysh Wikipedia",
+  "language": "Talysh"
+ },
+ {
+  "value": "ta.wikipedia",
+  "title": "Tamil Wikipedia",
+  "language": "Tamil"
+ },
+ {
+  "value": "roa-tara.wikipedia",
+  "title": "Tarandíne Wikipedia",
+  "language": "Tarantino"
+ },
+ {
+  "value": "tt.wikipedia",
+  "title": "Tatar Wikipedia",
+  "language": "Tatar"
+ },
+ {
+  "value": "te.wikipedia",
+  "title": "Telugu Wikipedia",
+  "language": "Telugu"
+ },
+ {
+  "value": "tet.wikipedia",
+  "title": "Tetum Wikipedia",
+  "language": "Tetum"
+ },
+ {
+  "value": "th.wikipedia",
+  "title": "Thai Wikipedia",
+  "language": "Thai"
+ },
+ {
+  "value": "bo.wikipedia",
+  "title": "Tibetan Wikipedia",
+  "language": "Tibetan"
+ },
+ {
+  "value": "tig.wikipedia",
+  "title": "Tigre Wikipedia",
+  "language": "Tigre"
+ },
+ {
+  "value": "ti.wikipedia",
+  "title": "Tigrinya Wikipedia",
+  "language": "Tigrinya"
+ },
+ {
+  "value": "bbc.wikipedia",
+  "title": "Toba Batak Wikipedia",
+  "language": "Batak Toba"
+ },
+ {
+  "value": "tpi.wikipedia",
+  "title": "Tok Pisin Wikipedia",
+  "language": "Tok Pisin"
+ },
+ {
+  "value": "tok.wikipedia",
+  "title": "Toki Pona Wikipedia",
+  "language": "Toki Pona"
+ },
+ {
+  "value": "to.wikipedia",
+  "title": "Tongan Wikipedia",
+  "language": "Tongan"
+ },
+ {
+  "value": "ts.wikipedia",
+  "title": "Tsonga Wikipedia",
+  "language": "Tsonga"
+ },
+ {
+  "value": "tn.wikipedia",
+  "title": "Tswana Wikipedia",
+  "language": "Tswana"
+ },
+ {
+  "value": "tcy.wikipedia",
+  "title": "Tulu Wikipedia",
+  "language": "Tulu"
+ },
+ {
+  "value": "tum.wikipedia",
+  "title": "Tumbuka Wikipedia",
+  "language": "Tumbuka"
+ },
+ {
+  "value": "tr.wikipedia",
+  "title": "Turkish Wikipedia",
+  "language": "Turkish"
+ },
+ {
+  "value": "tk.wikipedia",
+  "title": "Turkmen Wikipedia",
+  "language": "Turkmen"
+ },
+ {
+  "value": "tyv.wikipedia",
+  "title": "Tuvinian Wikipedia",
+  "language": "Tuvinian"
+ },
+ {
+  "value": "tw.wikipedia",
+  "title": "Twi Wikipedia",
+  "language": "Twi"
+ },
+ {
+  "value": "kcg.wikipedia",
+  "title": "Tyap Wikipedia",
+  "language": "Tyap"
+ },
+ {
+  "value": "udm.wikipedia",
+  "title": "Udmurt Wikipedia",
+  "language": "Udmurt"
+ },
+ {
+  "value": "uk.wikipedia",
+  "title": "Ukrainian Wikipedia",
+  "language": "Ukrainian"
+ },
+ {
+  "value": "hsb.wikipedia",
+  "title": "Upper Sorbian Wikipedia",
+  "language": "Upper Sorbian"
+ },
+ {
+  "value": "ur.wikipedia",
+  "title": "Urdu Wikipedia",
+  "language": "Urdu"
+ },
+ {
+  "value": "ug.wikipedia",
+  "title": "Uyghur Wikipedia",
+  "language": "Uyghur"
+ },
+ {
+  "value": "uz.wikipedia",
+  "title": "Uzbek Wikipedia",
+  "language": "Uzbek"
+ },
+ {
+  "value": "ve.wikipedia",
+  "title": "Venda Wikipedia",
+  "language": "Venda"
+ },
+ {
+  "value": "vec.wikipedia",
+  "title": "Venetian Wikipedia",
+  "language": "Venetian"
+ },
+ {
+  "value": "vep.wikipedia",
+  "title": "Veps Wikipedia",
+  "language": "Veps"
+ },
+ {
+  "value": "vi.wikipedia",
+  "title": "Vietnamese Wikipedia",
+  "language": "Vietnamese"
+ },
+ {
+  "value": "vo.wikipedia",
+  "title": "Volapük Wikipedia",
+  "language": "Volapük"
+ },
+ {
+  "value": "fiu-vro.wikipedia",
+  "title": "Võro Wikipedia",
+  "language": "Võro"
+ },
+ {
+  "value": "wa.wikipedia",
+  "title": "Walloon Wikipedia",
+  "language": "Walloon"
+ },
+ {
+  "value": "war.wikipedia",
+  "title": "Waray Wikipedia",
+  "language": "Waray"
+ },
+ {
+  "value": "guc.wikipedia",
+  "title": "Wayuu Wikipedia",
+  "language": "Wayuu"
+ },
+ {
+  "value": "cy.wikipedia",
+  "title": "Welsh Wikipedia",
+  "language": "Welsh"
+ },
+ {
+  "value": "bdr.wikipedia",
+  "title": "West Coast Bajau Wikipedia",
+  "language": "West Coast Bajau"
+ },
+ {
+  "value": "vls.wikipedia",
+  "title": "West Flemish Wikipedia",
+  "language": "West Flemish"
+ },
+ {
+  "value": "hyw.wikipedia",
+  "title": "Western Armenian Wikipedia",
+  "language": "Western Armenian"
+ },
+ {
+  "value": "fy.wikipedia",
+  "title": "Western Frisian Wikipedia",
+  "language": "Western Frisian"
+ },
+ {
+  "value": "mrj.wikipedia",
+  "title": "Western Mari Wikipedia",
+  "language": "Western Mari"
+ },
+ {
+  "value": "pnb.wikipedia",
+  "title": "Western Punjabi Wikipedia",
+  "language": "Western Punjabi"
+ },
+ {
+  "value": "wo.wikipedia",
+  "title": "Wolof Wikipedia",
+  "language": "Wolof"
+ },
+ {
+  "value": "wuu.wikipedia",
+  "title": "Wu Chinese Wikipedia",
+  "language": "Wu"
+ },
+ {
+  "value": "xh.wikipedia",
+  "title": "Xhosa Wikipedia",
+  "language": "Xhosa"
+ },
+ {
+  "value": "yi.wikipedia",
+  "title": "Yiddish Wikipedia",
+  "language": "Yiddish"
+ },
+ {
+  "value": "yo.wikipedia",
+  "title": "Yoruba Wikipedia",
+  "language": "Yoruba"
+ },
+ {
+  "value": "diq.wikipedia",
+  "title": "Zazaki Wikipedia",
+  "language": "Dimli"
+ },
+ {
+  "value": "zea.wikipedia",
+  "title": "Zeelandic Wikipedia",
+  "language": "Zeelandic"
+ },
+ {
+  "value": "za.wikipedia",
+  "title": "Zhuang Wikipedia",
+  "language": "Zhuang"
+ },
+ {
+  "value": "zu.wikipedia",
+  "title": "Zulu Wikipedia",
+  "language": "Zulu"
+ }
+]
