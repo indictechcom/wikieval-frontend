@@ -74,11 +74,13 @@ const locked = computed(
 )
 
 const DEFAULT_PARAMS = [
-  { name: 'Quality', points: 4, description: 'Article structure & content quality' },
-  { name: 'Sources', points: 3, description: 'References & citations' },
-  { name: 'Neutrality', points: 2, description: 'Unbiased writing' },
-  { name: 'Formatting', points: 1, description: 'Presentation & formatting' },
+  { name: 'Quality', description: 'Article structure & content quality' },
+  { name: 'Sources', description: 'References & citations' },
+  { name: 'Neutrality', description: 'Unbiased writing' },
+  { name: 'Formatting', description: 'Presentation & formatting' },
 ]
+// Each parameter is scored 0..scale; organizers pick one scale per contest.
+const SCALES = [5, 10]
 
 const blankForm = () => ({
   name: '',
@@ -99,6 +101,7 @@ const blankForm = () => ({
   // Jury reviews each article needs before its result is final (1 = the first
   // review is final; 2+ = majority decides, score is the average).
   reviews_required: 1,
+  scale: 10,
   parameters: DEFAULT_PARAMS.map((p) => ({ ...p })),
   organizers: [],
   jury_members: [],
@@ -167,10 +170,15 @@ function fromContest(c) {
     marks_setting_accepted: c.marks_setting_accepted ?? 10,
     marks_setting_rejected: c.marks_setting_rejected ?? 0,
     reviews_required: c.reviews_required ?? 1,
+    // Older contests may store mixed per-parameter points; they fall back to
+    // 10 here and get the uniform scale when re-saved.
+    scale: SCALES.includes(sp.parameters?.[0]?.points) &&
+      sp.parameters.every((p) => p.points === sp.parameters[0].points)
+      ? sp.parameters[0].points
+      : 10,
     parameters: sp.parameters?.length
       ? sp.parameters.map((p) => ({
           name: p.name,
-          points: p.points ?? 0,
           description: p.description || '',
           auto: p.auto ? { ...p.auto } : null,
         }))
@@ -187,13 +195,14 @@ const scoringMode = ref('simple') // 'simple' | 'multi_parameter'
 const loading = ref(false)
 const error = ref('')
 
-// Max score is the sum of the parameters' point allocations.
-const totalPoints = computed(() =>
-  form.value.parameters.reduce((sum, p) => sum + (Number(p.points) || 0), 0),
-)
+// Every parameter is worth `scale`, so the max score is parameters × scale.
+const totalPoints = computed(() => form.value.parameters.length * form.value.scale)
+
+// True when the loaded contest stored mixed per-parameter points (pre-scale).
+const legacyPoints = ref(false)
 
 function addParameter() {
-  form.value.parameters.push({ name: '', points: 0, description: '', auto: null })
+  form.value.parameters.push({ name: '', description: '', auto: null })
 }
 function removeParameter(index) {
   if (form.value.parameters.length > 1) form.value.parameters.splice(index, 1)
@@ -228,8 +237,7 @@ const valid = computed(() => {
     return false
   if (scoringMode.value === 'multi_parameter') {
     return (
-      totalPoints.value > 0 &&
-      f.parameters.every((p) => p.name.trim() && Number(p.points) > 0)
+      SCALES.includes(f.scale) && f.parameters.every((p) => p.name.trim())
     )
   }
   return (
@@ -241,6 +249,10 @@ watch(open, (isOpen) => {
   if (isOpen) {
     const source = props.contest || props.parent
     form.value = source ? fromContest(source) : blankForm()
+    const stored = source?.scoring_parameters?.parameters || []
+    legacyPoints.value =
+      !!source?.scoring_parameters?.enabled &&
+      !(SCALES.includes(stored[0]?.points) && stored.every((p) => p.points === stored[0].points))
     if (isChild.value) {
       // Defaults come from the parent; identity fields start fresh.
       form.value.name = ''
@@ -299,7 +311,7 @@ function buildPayload() {
       max_score: totalPoints.value,
       parameters: f.parameters.map((p) => ({
         name: p.name.trim(),
-        points: Number(p.points) || 0,
+        points: f.scale,
         description: p.description?.trim() || '',
         // Only persist a complete auto rule.
         ...(p.auto && p.auto.metric && p.auto.op && p.auto.value !== '' && p.auto.value != null
@@ -626,9 +638,32 @@ async function submit() {
               <!-- Multi-parameter -->
               <template v-else>
                 <p class="text-caption text-medium-emphasis mb-3">
-                  Allocate points to each parameter. The maximum score is their
-                  total; a jury awards up to that many points per parameter.
+                  Each parameter is scored from 0 to the scale you pick. The
+                  maximum score is the number of parameters × the scale.
                 </p>
+
+                <v-btn-toggle
+                  v-model="form.scale"
+                  mandatory
+                  divided
+                  density="comfortable"
+                  color="primary"
+                  class="mb-3"
+                >
+                  <v-btn v-for="n in SCALES" :key="n" :value="n">
+                    Out of {{ n }}
+                  </v-btn>
+                </v-btn-toggle>
+                <v-alert
+                  v-if="legacyPoints"
+                  type="info"
+                  variant="tonal"
+                  density="compact"
+                  class="mb-3"
+                >
+                  This contest used custom per-parameter points. Saving applies
+                  the {{ form.scale }}-point scale to every parameter.
+                </v-alert>
 
                 <div
                   v-for="(param, i) in form.parameters"
@@ -646,16 +681,6 @@ async function submit() {
                       density="compact"
                       hide-details
                       style="flex: 1 1 150px"
-                    />
-                    <v-text-field
-                      v-model.number="param.points"
-                      label="Points"
-                      type="number"
-                      min="1"
-                      variant="outlined"
-                      density="compact"
-                      hide-details
-                      style="width: 96px"
                     />
                     <v-text-field
                       v-model="param.description"
