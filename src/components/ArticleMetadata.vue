@@ -95,8 +95,10 @@ const rows = computed(() => [
   },
   {
     label: 'Images',
-    value: num(m.value.image_count),
-    req: req(r.value.min_image_count, m.value.image_count),
+    value: m.value.image_count == null ? 'Unavailable' : m.value.image_count_scope === 'submitter_campaign' ? `${num(m.value.image_count)} new` : num(m.value.image_count),
+    req: m.value.image_count == null ? null : req(r.value.min_image_count, m.value.image_count),
+    unavailable: m.value.image_count == null,
+    hint: m.value.image_count_scope === 'submitter_campaign' ? 'Images added by the submitter during the campaign and still present in the article.' : 'Images recorded when this article was evaluated.',
   },
   { label: 'Creator', value: m.value.creator || '—' },
   { label: 'Created', value: dateUTC(m.value.created_at) },
