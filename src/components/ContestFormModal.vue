@@ -340,7 +340,7 @@ async function submit() {
 </script>
 
 <template>
-  <v-dialog v-model="open" max-width="860" scrollable>
+  <v-dialog v-model="open" max-width="860" scrollable persistent>
     <v-card>
       <v-toolbar color="primary" density="comfortable">
         <v-icon :icon="isEdit ? mdiPencil : mdiPlus" class="ms-4" />
