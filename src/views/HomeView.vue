@@ -1,6 +1,9 @@
 <script setup>
 import { mdiAccountGroup, mdiPlusCircle, mdiGavel } from '@mdi/js'
 import { loginUrl } from '../api/auth'
+import { useAuth } from '../composables/useAuth'
+
+const { logged } = useAuth()
 
 const roles = [
   {
@@ -39,7 +42,22 @@ const roles = [
         <v-btn size="large" color="white" variant="flat" to="/contests">
           Browse Contests
         </v-btn>
-        <v-btn size="large" color="white" variant="outlined" :href="loginUrl">
+        <v-btn
+          v-if="logged"
+          size="large"
+          color="white"
+          variant="outlined"
+          to="/dashboard"
+        >
+          Go to Dashboard
+        </v-btn>
+        <v-btn
+          v-else
+          size="large"
+          color="white"
+          variant="outlined"
+          :href="loginUrl"
+        >
           Get Started
         </v-btn>
       </div>
