@@ -1,0 +1,128 @@
+name: Deploy service
+run-name: Deploy frontend ${{ github.ref_name }} to Toolforge
+
+# Manual only: Actions tab -> "Deploy service" -> Run workflow -> pick a branch.
+#
+# Toolforge builds one image from the machine-written DEPLOY_BRANCH of
+# wikieval-backend (nobody pushes to it by hand; it holds a single commit that
+# every deploy replaces). The backend serves this app
+# from templates/index.html and static/. This workflow builds the chosen
+# branch, commits the build onto DEPLOY_BRANCH, and asks Toolforge to build
+# and restart.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# One deploy at a time; a second run waits instead of racing the first.
+concurrency:
+  group: toolforge-deploy
+  cancel-in-progress: false
+
+env:
+  TOOL_NAME: wikieval-dev
+  BACKEND_REPO: indictechcom/wikieval-backend
+  # Must match build.ref in the backend's toolforge.yaml.
+  DEPLOY_BRANCH: auto-deploy/wikieval-dev
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    # Holds TOOLFORGE_DEPLOY_TOKEN and BACKEND_DEPLOY_KEY. Add required
+    # reviewers to this environment to restrict who can deploy.
+    environment: toolforge
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run build
+
+      - name: Check the backend deploy branch exists
+        run: |
+          if ! git ls-remote --exit-code --heads "https://github.com/${BACKEND_REPO}" "${DEPLOY_BRANCH}" >/dev/null; then
+            echo "::error::${BACKEND_REPO} has no ${DEPLOY_BRANCH} branch yet. Run 'Deploy service' in the backend repo first."
+            exit 1
+          fi
+
+      - name: Check out the backend deploy branch
+        uses: actions/checkout@v5
+        with:
+          repository: ${{ env.BACKEND_REPO }}
+          ref: ${{ env.DEPLOY_BRANCH }}
+          ssh-key: ${{ secrets.BACKEND_DEPLOY_KEY }}
+          path: backend-deploy
+
+      - name: Publish the build to the backend deploy branch
+        working-directory: backend-deploy
+        env:
+          REF_NAME: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          # Vite builds with base /static/, so everything except index.html is
+          # served from the backend's static folder.
+          rm -rf static
+          mkdir -p static templates
+          cp -R ../dist/. static/
+          mv static/index.html templates/index.html
+          echo "${REF_NAME}@${GITHUB_SHA}" > .frontend-version
+
+          git add -A -f static templates/index.html .frontend-version
+
+          # A parentless commit replaces the previous one, so the branch never
+          # accumulates history. The lease makes the push fail, instead of
+          # overwriting, if another deploy moved the branch in the meantime.
+          tip=$(git rev-parse HEAD)
+          commit=$(git commit-tree "$(git write-tree)" \
+            -m "Deploy frontend ${REF_NAME}@${GITHUB_SHA::7}" \
+            -m "backend: $(cat .backend-version 2>/dev/null || echo unknown)" \
+            -m "frontend: $(cat .frontend-version)")
+          git push --force-with-lease="refs/heads/${DEPLOY_BRANCH}:${tip}" \
+            origin "$commit:refs/heads/${DEPLOY_BRANCH}"
+
+      - name: Deploy on Toolforge
+        env:
+          TOOLFORGE_DEPLOY_TOKEN: ${{ secrets.TOOLFORGE_DEPLOY_TOKEN }}
+          DESCRIPTION: frontend ${{ github.ref_name }}@${{ github.sha }} by ${{ github.actor }}
+        run: |
+          set -euo pipefail
+          if [ -z "$TOOLFORGE_DEPLOY_TOKEN" ]; then
+            echo "::error::TOOLFORGE_DEPLOY_TOKEN secret is not set (environment: toolforge)."
+            exit 1
+          fi
+          api="https://api.svc.toolforge.org/components/v1/tool/${TOOL_NAME}/deployment"
+
+          created=$(jq --null-input --arg description "$DESCRIPTION" '{$description}' \
+            | curl -sS --fail-with-body -X POST --json @- "${api}?token=${TOOLFORGE_DEPLOY_TOKEN}")
+          deploy_id=$(jq -r '.data.deploy_id' <<<"$created")
+          echo "Deployment ${deploy_id} created"
+
+          # Up to 30 minutes for the build and restart.
+          for _ in $(seq 1 180); do
+            sleep 10
+            current=$(curl -sS --fail-with-body "${api}/${deploy_id}?token=${TOOLFORGE_DEPLOY_TOKEN}")
+            status=$(jq -r '.data.status' <<<"$current")
+            echo "${status}: $(jq -r '.data.long_status' <<<"$current")"
+            case "$status" in
+              pending|running) ;;
+              successful)
+                echo "Deployed: https://${TOOL_NAME}.toolforge.org/"
+                exit 0 ;;
+              *)
+                jq '.data | {status, long_status, builds, runs}' <<<"$current"
+                echo "::error::Toolforge deployment ${deploy_id} ended as ${status}."
+                exit 1 ;;
+            esac
+          done
+          echo "::error::Timed out waiting for Toolforge deployment ${deploy_id}."
+          exit 1
